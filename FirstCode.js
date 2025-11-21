@@ -19,3 +19,4 @@ test('Sign Up page verification', async ({ page }) => {
   // Assertion - check success message
   await expect(page.locator('text=Registration successful')).toBeVisible();
 });
+
